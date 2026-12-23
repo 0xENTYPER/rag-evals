@@ -1,0 +1,79 @@
+{"id": "q01", "question": "How wide should each level of indentation be?", "doc": "pep-0008", "evidence": "use 4 spaces per indentation level"}
+{"id": "q02", "question": "What is the longest a line of code is allowed to be?", "doc": "pep-0008", "evidence": "limit all lines to a maximum of 79 characters"}
+{"id": "q03", "question": "Should I check for None with == or with is?", "doc": "pep-0008", "evidence": "comparisons to singletons like none"}
+{"id": "q04", "question": "Is it fine to give a lambda a name by assigning it to a variable?", "doc": "pep-0008", "evidence": "assignment statement that binds a lambda expression"}
+{"id": "q05", "question": "Why should I avoid catching everything with an except clause that names no exception?", "doc": "pep-0008", "evidence": "instead of using a bare `except:` clause"}
+{"id": "q06", "question": "What does the Zen of Python say about errors that go unnoticed?", "doc": "pep-0020", "evidence": "errors should never pass silently"}
+{"id": "q07", "question": "Which quote characters should surround a docstring?", "doc": "pep-0257", "evidence": "triple double quotes"}
+{"id": "q08", "question": "Should a one-line docstring read like an instruction or like a description of what the function does?", "doc": "pep-0257", "evidence": "effect as a command"}
+{"id": "q09", "question": "Where can I read a function's annotations at runtime?", "doc": "pep-3107", "evidence": "available via the function's `__annotations__` attribute"}
+{"id": "q10", "question": "How can a class be treated as a subclass of an abstract base class without inheriting from it?", "doc": "pep-3119", "evidence": "after the call `b.register(c)`"}
+{"id": "q11", "question": "Which two methods does an object need so it can be used in a with statement?", "doc": "pep-0343", "evidence": "context managers provide `__enter__()` and `__exit__()` methods"}
+{"id": "q12", "question": "How can I write a context manager as a generator function instead of a class?", "doc": "pep-0343", "evidence": "@contextmanager def opening(filename)"}
+{"id": "q13", "question": "When a generator delegates to another generator, what value does the delegating expression evaluate to?", "doc": "pep-0380", "evidence": "is the first argument to the `stopiteration`"}
+{"id": "q14", "question": "How does the interpreter detect that it is running inside a virtual environment?", "doc": "pep-0405", "evidence": "if a `pyvenv.cfg` file is found"}
+{"id": "q15", "question": "How do I let a virtual environment see packages installed globally?", "doc": "pep-0405", "evidence": "`include-system-site-packages`"}
+{"id": "q16", "question": "What is the point of a package whose code is spread over several directories?", "doc": "pep-0420", "evidence": "namespace packages are a mechanism for splitting a single python package across multiple directories"}
+{"id": "q17", "question": "What happens when two members of an enumeration are given the same value?", "doc": "pep-0435", "evidence": "b is an alias to a"}
+{"id": "q18", "question": "What does the tilde-equals operator match in a version requirement?", "doc": "pep-0440", "evidence": "a compatible release clause consists of the compatible release operator"}
+{"id": "q19", "question": "How is a release candidate written in a version number?", "doc": "pep-0440", "evidence": "x.yrcn"}
+{"id": "q20", "question": "What is the plus sign followed by a label at the end of a version string for?", "doc": "pep-0440", "evidence": "local version identifiers must comply with the following scheme"}
+{"id": "q21", "question": "How do I write one function with different implementations depending on the type of its first argument?", "doc": "pep-0443", "evidence": "decorate it with the `@singledispatch` decorator"}
+{"id": "q22", "question": "Can a single function call contain more than one star-unpacked argument?", "doc": "pep-0448", "evidence": "arbitrary number of unpackings"}
+{"id": "q23", "question": "Can I use star unpacking inside a list comprehension?", "doc": "pep-0448", "evidence": "does not include unpacking operators inside list, set and dictionary comprehensions"}
+{"id": "q24", "question": "Why is the textbook computational formula for variance a bad idea in code?", "doc": "pep-0450", "evidence": "it is numerically unstable and can be extremely inaccurate"}
+{"id": "q25", "question": "How do I silence the type checker on one specific line?", "doc": "pep-0484", "evidence": "a `# type: ignore` comment"}
+{"id": "q26", "question": "What makes an object usable with the await keyword?", "doc": "pep-0492", "evidence": "an object with an `__await__` method"}
+{"id": "q27", "question": "Is there a version of the with statement that can wait on entering and leaving the block?", "doc": "pep-0492", "evidence": "the new `async with` statement lets python programs perform asynchronous calls"}
+{"id": "q28", "question": "How do I put a literal curly bracket in an f-string?", "doc": "pep-0498", "evidence": "any doubled braces"}
+{"id": "q29", "question": "What must the hook that produces a wheel do and return?", "doc": "pep-0517", "evidence": "must build a .whl file"}
+{"id": "q30", "question": "In which table of the project file do build requirements go?", "doc": "pep-0518", "evidence": "the `[build-system]` table is used to store build-related data"}
+{"id": "q31", "question": "What did pip do before projects could declare what they need in order to be built?", "doc": "pep-0518", "evidence": "simply assume that setuptools is necessary"}
+{"id": "q32", "question": "Can a coroutine function also produce a stream of values with yield?", "doc": "pep-0525", "evidence": "adding support for *asynchronous generators*"}
+{"id": "q33", "question": "How do I tell the type checker that an annotated attribute belongs to the class and not to each instance?", "doc": "pep-0526", "evidence": "here `classvar` is a special class defined by the typing module"}
+{"id": "q34", "question": "How can a user-defined protocol be made to work with isinstance checks?", "doc": "pep-0544", "evidence": "special `@runtime_checkable` decorator"}
+{"id": "q35", "question": "Why does checking types by shape rather than by inheritance suit Python?", "doc": "pep-0544", "evidence": "structural subtyping is natural for python programmers"}
+{"id": "q36", "question": "How do I give a dataclass field a fresh empty list as its default?", "doc": "pep-0557", "evidence": "`default_factory`: if provided, it must be a zero-argument callable"}
+{"id": "q37", "question": "How do I stop instances of a dataclass from being modified after creation?", "doc": "pep-0557", "evidence": "`frozen`: if true"}
+{"id": "q38", "question": "How can a module warn when someone uses an old name that is going away?", "doc": "pep-0562", "evidence": "managing deprecation warnings"}
+{"id": "q39", "question": "Which import makes annotations stop being evaluated when a function is defined?", "doc": "pep-0563", "evidence": "from __future__ import annotations"}
+{"id": "q40", "question": "What marker in a function signature forbids passing some arguments by keyword?", "doc": "pep-0570", "evidence": "new syntax, `/`, for specifying positional-only parameters"}
+{"id": "q41", "question": "Can I write y := f(x) as a statement on its own line?", "doc": "pep-0572", "evidence": "unparenthesized assignment expressions are prohibited at the top level"}
+{"id": "q42", "question": "What nickname did the assignment expression operator get?", "doc": "pep-0572", "evidence": "became informally known as \"the walrus operator\""}
+{"id": "q43", "question": "Do I still need to import List from typing to annotate a list of integers?", "doc": "pep-0585", "evidence": "enable support for the generics syntax in all standard collections"}
+{"id": "q44", "question": "How do I say that a parameter only accepts one particular constant value?", "doc": "pep-0586", "evidence": "literal types indicate that some expression has literally a specific value"}
+{"id": "q45", "question": "How do I declare a dictionary type whose keys may all be left out?", "doc": "pep-0589", "evidence": "total=false"}
+{"id": "q46", "question": "How do I tell the type checker that a method must not be overridden in subclasses?", "doc": "pep-0591", "evidence": "method decorated with `@final` from being overridden"}
+{"id": "q47", "question": "How can I attach extra information to a type hint without changing the type?", "doc": "pep-0593", "evidence": "via the typehint `annotated[t, x]`"}
+{"id": "q48", "question": "Can the vertical bar form of a union be passed to isinstance?", "doc": "pep-0604", "evidence": "allows it to appear in `isinstance` and `issubclass` calls"}
+{"id": "q49", "question": "How do I type a decorator so the wrapped function keeps its parameter types?", "doc": "pep-0612", "evidence": "proposes `typing.paramspec` and `typing.concatenate`"}
+{"id": "q50", "question": "How do I make it explicit that an assignment defines a type alias and not a variable?", "doc": "pep-0613", "evidence": "`typename: typealias = expression`"}
+{"id": "q51", "question": "What is the safe way to cut a known beginning off a string?", "doc": "pep-0616", "evidence": "`removeprefix()` and `removesuffix()`"}
+{"id": "q52", "question": "What kind of parser replaced the old one in CPython?", "doc": "pep-0617", "evidence": "replacing the current ll(1)-based parser"}
+{"id": "q53", "question": "How do I make zip fail when its inputs have different lengths?", "doc": "pep-0618", "evidence": "keyword-only argument `strict=true`"}
+{"id": "q54", "question": "Why was a checking flag added to zip when zip_longest already existed?", "doc": "pep-0618", "evidence": "`zip_longest` already exists in `itertools`"}
+{"id": "q55", "question": "How do I match several alternative commands in a single case?", "doc": "pep-0636", "evidence": "the `|` symbol in patterns combines them as alternatives"}
+{"id": "q56", "question": "How do I add an extra condition to a case in a match statement?", "doc": "pep-0636", "evidence": "guards consist of the `if` keyword followed by any expression"}
+{"id": "q57", "question": "Which kinds of pattern are guaranteed to always match?", "doc": "pep-0634", "evidence": "capture patterns and wildcard patterns are irrefutable"}
+{"id": "q58", "question": "How do I type a function over arrays with any number of dimensions?", "doc": "pep-0646", "evidence": "we introduce `typevartuple`"}
+{"id": "q59", "question": "How do I handle several unrelated exceptions that were raised together?", "doc": "pep-0654", "evidence": "a new syntax `except*` for handling"}
+{"id": "q60", "question": "How do I make just one key of a typed dictionary optional?", "doc": "pep-0655", "evidence": "`notrequired[]`, which can be used on individual items"}
+{"id": "q61", "question": "How does a traceback show which part of the line failed?", "doc": "pep-0657", "evidence": "display a sequence of carets"}
+{"id": "q62", "question": "How can I switch off the extra column information stored for tracebacks?", "doc": "pep-0657", "evidence": "`pythonnodebugranges`"}
+{"id": "q63", "question": "How do I annotate a method that returns an instance of whatever class it is called on?", "doc": "pep-0673", "evidence": "annotate methods that return an instance of their class"}
+{"id": "q64", "question": "How can the type system stop user input from being used to build a database query?", "doc": "pep-0675", "evidence": "this pep introduces a supertype of literal string types"}
+{"id": "q65", "question": "Can the standard library TOML module write TOML files?", "doc": "pep-0680", "evidence": "does not propose `tomllib.dump` or `tomllib.dumps`"}
+{"id": "q66", "question": "Should a TOML file be opened in text mode or in bytes mode before loading it?", "doc": "pep-0680", "evidence": "`tomllib.load` deserializes a binary file-like object"}
+{"id": "q67", "question": "How can a library that generates __init__ methods like dataclasses be understood by type checkers?", "doc": "pep-0681", "evidence": "addition of a `dataclass_transform` decorator"}
+{"id": "q68", "question": "What happens to the reference count of an object that is never freed?", "doc": "pep-0683", "evidence": "such an object's refcount will never reach 0"}
+{"id": "q69", "question": "Is there a shorter way to declare the type parameters of a generic class?", "doc": "pep-0695", "evidence": "improved syntax for specifying type parameters within a generic class"}
+{"id": "q70", "question": "What happens when a type variable is not given a type and it has a fallback?", "doc": "pep-0696", "evidence": "this pep introduces the concept of type defaults for type parameters"}
+{"id": "q71", "question": "How can a type checker catch that a parent method was renamed and my override no longer overrides anything?", "doc": "pep-0698", "evidence": "adding an `@override` decorator"}
+{"id": "q72", "question": "Can I use double quotes inside the braces of a double-quoted f-string?", "doc": "pep-0701", "evidence": "with the same quote type"}
+{"id": "q73", "question": "Which build option produces a CPython without the global interpreter lock?", "doc": "pep-0703", "evidence": "build configuration (`--disable-gil`)"}
+{"id": "q74", "question": "How does the free-threaded build keep reference counting cheap for the thread that owns an object?", "doc": "pep-0703", "evidence": "biased reference counting"}
+{"id": "q75", "question": "What change made list comprehensions cheaper to execute?", "doc": "pep-0709", "evidence": "proposes to inline list, dictionary, and set comprehensions"}
+{"id": "q76", "question": "How do I list the packages a single script file needs, inside the file?", "doc": "pep-0723", "evidence": "example of a script with embedded metadata"}
+{"id": "q77", "question": "Where in the project file do development-only requirement lists go?", "doc": "pep-0735", "evidence": "lists within a `[dependency-groups]` table"}
+{"id": "q78", "question": "How can one group of requirements reuse another group?", "doc": "pep-0735", "evidence": "`\"include-group\"`"}
+{"id": "q79", "question": "Which new module offers tools for reading annotations that are evaluated lazily?", "doc": "pep-0749", "evidence": "a new standard library module, `annotationlib`"}

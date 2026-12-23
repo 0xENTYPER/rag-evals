@@ -1,0 +1,1044 @@
+{
+ "retriever": "lsa",
+ "reranker": "none",
+ "candidates": 30,
+ "questions": 79,
+ "hit": {
+  "1": 0.13924050632911392,
+  "3": 0.35443037974683544,
+  "5": 0.43037974683544306,
+  "10": 0.5569620253164557
+ },
+ "mrr": 0.26289933694996986,
+ "ndcg": 0.3233684367363896,
+ "candidate_recall": 0.7341772151898734,
+ "rows": [
+  {
+   "id": "q01",
+   "question": "How wide should each level of indentation be?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0008#3",
+    "pep-0257#11",
+    "pep-0008#4",
+    "pep-0008#6",
+    "pep-0008#61"
+   ]
+  },
+  {
+   "id": "q02",
+   "question": "What is the longest a line of code is allowed to be?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0008#25",
+    "pep-0008#7",
+    "pep-0257#6",
+    "pep-0008#61",
+    "pep-0008#8"
+   ]
+  },
+  {
+   "id": "q03",
+   "question": "Should I check for None with == or with is?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#10",
+    "pep-0570#21",
+    "pep-0484#38",
+    "pep-0544#29",
+    "pep-0544#24"
+   ]
+  },
+  {
+   "id": "q04",
+   "question": "Is it fine to give a lambda a name by assigning it to a variable?",
+   "rank": 14,
+   "first_stage_rank": 14,
+   "top": [
+    "pep-3107#6",
+    "pep-0572#8",
+    "pep-0570#21",
+    "pep-0634#12",
+    "pep-0593#9"
+   ]
+  },
+  {
+   "id": "q05",
+   "question": "Why should I avoid catching everything with an except clause that names no exception?",
+   "rank": 6,
+   "first_stage_rank": 6,
+   "top": [
+    "pep-0654#25",
+    "pep-0654#59",
+    "pep-0654#56",
+    "pep-0654#52",
+    "pep-0654#46"
+   ]
+  },
+  {
+   "id": "q06",
+   "question": "What does the Zen of Python say about errors that go unnoticed?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0636#12",
+    "pep-0020#1",
+    "pep-0636#14",
+    "pep-0020#0",
+    "pep-0654#3"
+   ]
+  },
+  {
+   "id": "q07",
+   "question": "Which quote characters should surround a docstring?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0257#3",
+    "pep-0257#13",
+    "pep-0257#6",
+    "pep-0008#17",
+    "pep-0257#0"
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "Should a one-line docstring read like an instruction or like a description of what the function does?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0257#6",
+    "pep-0257#4",
+    "pep-0257#13",
+    "pep-0257#7",
+    "pep-0257#5"
+   ]
+  },
+  {
+   "id": "q09",
+   "question": "Where can I read a function's annotations at runtime?",
+   "rank": 13,
+   "first_stage_rank": 13,
+   "top": [
+    "pep-3107#10",
+    "pep-3107#9",
+    "pep-3107#2",
+    "pep-3107#0",
+    "pep-0526#4"
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "How can a class be treated as a subclass of an abstract base class without inheriting from it?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#27",
+    "pep-3119#16",
+    "pep-3119#13",
+    "pep-3119#30",
+    "pep-0698#0"
+   ]
+  },
+  {
+   "id": "q11",
+   "question": "Which two methods does an object need so it can be used in a with statement?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0343#0",
+    "pep-3119#1",
+    "pep-0343#22",
+    "pep-0343#17",
+    "pep-0343#21"
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "How can I write a context manager as a generator function instead of a class?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0343#24",
+    "pep-0343#21",
+    "pep-0343#23",
+    "pep-0492#14",
+    "pep-0492#28"
+   ]
+  },
+  {
+   "id": "q13",
+   "question": "When a generator delegates to another generator, what value does the delegating expression evaluate to?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0380#4",
+    "pep-0380#0",
+    "pep-0380#5",
+    "pep-0380#6",
+    "pep-0380#17"
+   ]
+  },
+  {
+   "id": "q14",
+   "question": "How does the interpreter detect that it is running inside a virtual environment?",
+   "rank": 17,
+   "first_stage_rank": 17,
+   "top": [
+    "pep-0405#9",
+    "pep-0405#5",
+    "pep-0405#8",
+    "pep-0405#7",
+    "pep-0405#17"
+   ]
+  },
+  {
+   "id": "q15",
+   "question": "How do I let a virtual environment see packages installed globally?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0405#6",
+    "pep-0405#0",
+    "pep-0405#9",
+    "pep-0405#5",
+    "pep-0405#7"
+   ]
+  },
+  {
+   "id": "q16",
+   "question": "What is the point of a package whose code is spread over several directories?",
+   "rank": 5,
+   "first_stage_rank": 5,
+   "top": [
+    "pep-0420#20",
+    "pep-0420#1",
+    "pep-0420#8",
+    "pep-0420#5",
+    "pep-0420#0"
+   ]
+  },
+  {
+   "id": "q17",
+   "question": "What happens when two members of an enumeration are given the same value?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0435#8",
+    "pep-0435#9",
+    "pep-0435#11",
+    "pep-0435#5",
+    "pep-0435#12"
+   ]
+  },
+  {
+   "id": "q18",
+   "question": "What does the tilde-equals operator match in a version requirement?",
+   "rank": 10,
+   "first_stage_rank": 10,
+   "top": [
+    "pep-0440#51",
+    "pep-0440#55",
+    "pep-0440#43",
+    "pep-0440#52",
+    "pep-0440#47"
+   ]
+  },
+  {
+   "id": "q19",
+   "question": "How is a release candidate written in a version number?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0440#54",
+    "pep-0440#14",
+    "pep-0440#16",
+    "pep-0440#12",
+    "pep-0440#45"
+   ]
+  },
+  {
+   "id": "q20",
+   "question": "What is the plus sign followed by a label at the end of a version string for?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0440#7",
+    "pep-0440#6",
+    "pep-0440#80",
+    "pep-0440#9",
+    "pep-0440#41"
+   ]
+  },
+  {
+   "id": "q21",
+   "question": "How do I write one function with different implementations depending on the type of its first argument?",
+   "rank": 12,
+   "first_stage_rank": 12,
+   "top": [
+    "pep-0484#5",
+    "pep-0484#6",
+    "pep-0443#11",
+    "pep-0484#49",
+    "pep-0484#29"
+   ]
+  },
+  {
+   "id": "q22",
+   "question": "Can a single function call contain more than one star-unpacked argument?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#29",
+    "pep-0008#41",
+    "pep-0443#13",
+    "pep-0646#48",
+    "pep-0443#0"
+   ]
+  },
+  {
+   "id": "q23",
+   "question": "Can I use star unpacking inside a list comprehension?",
+   "rank": 9,
+   "first_stage_rank": 9,
+   "top": [
+    "pep-0448#9",
+    "pep-0448#4",
+    "pep-0646#7",
+    "pep-0448#7",
+    "pep-0646#12"
+   ]
+  },
+  {
+   "id": "q24",
+   "question": "Why is the textbook computational formula for variance a bad idea in code?",
+   "rank": 6,
+   "first_stage_rank": 6,
+   "top": [
+    "pep-0695#47",
+    "pep-0008#19",
+    "pep-0450#5",
+    "pep-0450#16",
+    "pep-0695#25"
+   ]
+  },
+  {
+   "id": "q25",
+   "question": "How do I silence the type checker on one specific line?",
+   "rank": 11,
+   "first_stage_rank": 11,
+   "top": [
+    "pep-0484#62",
+    "pep-0484#32",
+    "pep-0695#43",
+    "pep-0484#61",
+    "pep-0484#51"
+   ]
+  },
+  {
+   "id": "q26",
+   "question": "What makes an object usable with the await keyword?",
+   "rank": 9,
+   "first_stage_rank": 9,
+   "top": [
+    "pep-0492#45",
+    "pep-0492#43",
+    "pep-0492#46",
+    "pep-0492#37",
+    "pep-0492#39"
+   ]
+  },
+  {
+   "id": "q27",
+   "question": "Is there a version of the with statement that can wait on entering and leaving the block?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0343#0",
+    "pep-0634#4",
+    "pep-0343#4",
+    "pep-0343#13",
+    "pep-0343#14"
+   ]
+  },
+  {
+   "id": "q28",
+   "question": "How do I put a literal curly bracket in an f-string?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0498#8",
+    "pep-0498#0",
+    "pep-0498#7",
+    "pep-0498#26",
+    "pep-0498#12"
+   ]
+  },
+  {
+   "id": "q29",
+   "question": "What must the hook that produces a wheel do and return?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0517#13",
+    "pep-0517#9",
+    "pep-0517#14",
+    "pep-0517#37",
+    "pep-0517#11"
+   ]
+  },
+  {
+   "id": "q30",
+   "question": "In which table of the project file do build requirements go?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0518#27",
+    "pep-0518#10",
+    "pep-0518#9",
+    "pep-0518#7",
+    "pep-0518#15"
+   ]
+  },
+  {
+   "id": "q31",
+   "question": "What did pip do before projects could declare what they need in order to be built?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0518#6",
+    "pep-0517#30",
+    "pep-0518#5",
+    "pep-0518#3",
+    "pep-0518#4"
+   ]
+  },
+  {
+   "id": "q32",
+   "question": "Can a coroutine function also produce a stream of values with yield?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0492#8",
+    "pep-0492#7",
+    "pep-0492#22",
+    "pep-0492#6",
+    "pep-0492#32"
+   ]
+  },
+  {
+   "id": "q33",
+   "question": "How do I tell the type checker that an annotated attribute belongs to the class and not to each instance?",
+   "rank": 11,
+   "first_stage_rank": 11,
+   "top": [
+    "pep-0484#5",
+    "pep-0484#6",
+    "pep-0591#6",
+    "pep-0526#11",
+    "pep-0593#7"
+   ]
+  },
+  {
+   "id": "q34",
+   "question": "How can a user-defined protocol be made to work with isinstance checks?",
+   "rank": 5,
+   "first_stage_rank": 5,
+   "top": [
+    "pep-0544#30",
+    "pep-0544#32",
+    "pep-0544#31",
+    "pep-0544#48",
+    "pep-0544#7"
+   ]
+  },
+  {
+   "id": "q35",
+   "question": "Why does checking types by shape rather than by inheritance suit Python?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0646#57",
+    "pep-0586#31",
+    "pep-0646#70",
+    "pep-0673#2",
+    "pep-0646#69"
+   ]
+  },
+  {
+   "id": "q36",
+   "question": "How do I give a dataclass field a fresh empty list as its default?",
+   "rank": 4,
+   "first_stage_rank": 4,
+   "top": [
+    "pep-0557#22",
+    "pep-0681#17",
+    "pep-0681#11",
+    "pep-0557#12",
+    "pep-0681#12"
+   ]
+  },
+  {
+   "id": "q37",
+   "question": "How do I stop instances of a dataclass from being modified after creation?",
+   "rank": 22,
+   "first_stage_rank": 22,
+   "top": [
+    "pep-0557#21",
+    "pep-0681#25",
+    "pep-0557#20",
+    "pep-0557#37",
+    "pep-0557#6"
+   ]
+  },
+  {
+   "id": "q38",
+   "question": "How can a module warn when someone uses an old name that is going away?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0562#1",
+    "pep-0450#19",
+    "pep-0749#20",
+    "pep-0562#3",
+    "pep-0562#5"
+   ]
+  },
+  {
+   "id": "q39",
+   "question": "Which import makes annotations stop being evaluated when a function is defined?",
+   "rank": 17,
+   "first_stage_rank": 17,
+   "top": [
+    "pep-0563#1",
+    "pep-0563#2",
+    "pep-3107#9",
+    "pep-0749#5",
+    "pep-0484#94"
+   ]
+  },
+  {
+   "id": "q40",
+   "question": "What marker in a function signature forbids passing some arguments by keyword?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0570#28",
+    "pep-0570#30",
+    "pep-0570#27",
+    "pep-0570#26",
+    "pep-0448#3"
+   ]
+  },
+  {
+   "id": "q41",
+   "question": "Can I write y := f(x) as a statement on its own line?",
+   "rank": 10,
+   "first_stage_rank": 10,
+   "top": [
+    "pep-0572#33",
+    "pep-0572#36",
+    "pep-0572#26",
+    "pep-0008#51",
+    "pep-0572#31"
+   ]
+  },
+  {
+   "id": "q42",
+   "question": "What nickname did the assignment expression operator get?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0572#43",
+    "pep-0572#42",
+    "pep-0572#0",
+    "pep-0572#8",
+    "pep-0572#1"
+   ]
+  },
+  {
+   "id": "q43",
+   "question": "Do I still need to import List from typing to annotate a list of integers?",
+   "rank": 4,
+   "first_stage_rank": 4,
+   "top": [
+    "pep-0563#23",
+    "pep-0585#12",
+    "pep-0484#43",
+    "pep-0585#0",
+    "pep-0612#3"
+   ]
+  },
+  {
+   "id": "q44",
+   "question": "How do I say that a parameter only accepts one particular constant value?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0570#8",
+    "pep-0570#9",
+    "pep-0570#3",
+    "pep-0570#5",
+    "pep-0681#19"
+   ]
+  },
+  {
+   "id": "q45",
+   "question": "How do I declare a dictionary type whose keys may all be left out?",
+   "rank": 12,
+   "first_stage_rank": 12,
+   "top": [
+    "pep-0589#24",
+    "pep-0589#27",
+    "pep-0589#26",
+    "pep-0589#28",
+    "pep-0589#9"
+   ]
+  },
+  {
+   "id": "q46",
+   "question": "How do I tell the type checker that a method must not be overridden in subclasses?",
+   "rank": 4,
+   "first_stage_rank": 4,
+   "top": [
+    "pep-0673#20",
+    "pep-0695#12",
+    "pep-0484#46",
+    "pep-0591#3",
+    "pep-0591#6"
+   ]
+  },
+  {
+   "id": "q47",
+   "question": "How can I attach extra information to a type hint without changing the type?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#10",
+    "pep-0657#16",
+    "pep-0657#5",
+    "pep-0484#50",
+    "pep-0657#8"
+   ]
+  },
+  {
+   "id": "q48",
+   "question": "Can the vertical bar form of a union be passed to isinstance?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0604#5",
+    "pep-0604#0",
+    "pep-0604#2",
+    "pep-0604#10",
+    "pep-0604#3"
+   ]
+  },
+  {
+   "id": "q49",
+   "question": "How do I type a decorator so the wrapped function keeps its parameter types?",
+   "rank": 12,
+   "first_stage_rank": 12,
+   "top": [
+    "pep-0612#2",
+    "pep-0612#3",
+    "pep-0695#61",
+    "pep-0695#59",
+    "pep-0695#0"
+   ]
+  },
+  {
+   "id": "q50",
+   "question": "How do I make it explicit that an assignment defines a type alias and not a variable?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0613#1",
+    "pep-0613#0",
+    "pep-0613#2",
+    "pep-0613#9",
+    "pep-0613#6"
+   ]
+  },
+  {
+   "id": "q51",
+   "question": "What is the safe way to cut a known beginning off a string?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0675#0",
+    "pep-0498#0",
+    "pep-0675#11",
+    "pep-0498#4",
+    "pep-0675#33"
+   ]
+  },
+  {
+   "id": "q52",
+   "question": "What kind of parser replaced the old one in CPython?",
+   "rank": 7,
+   "first_stage_rank": 7,
+   "top": [
+    "pep-0617#9",
+    "pep-0617#38",
+    "pep-0617#36",
+    "pep-0617#37",
+    "pep-0617#16"
+   ]
+  },
+  {
+   "id": "q53",
+   "question": "How do I make zip fail when its inputs have different lengths?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0618#0",
+    "pep-0618#6",
+    "pep-0618#5",
+    "pep-0618#13",
+    "pep-0618#10"
+   ]
+  },
+  {
+   "id": "q54",
+   "question": "Why was a checking flag added to zip when zip_longest already existed?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0618#9",
+    "pep-0618#14",
+    "pep-0618#11",
+    "pep-0618#12",
+    "pep-0618#0"
+   ]
+  },
+  {
+   "id": "q55",
+   "question": "How do I match several alternative commands in a single case?",
+   "rank": 9,
+   "first_stage_rank": 9,
+   "top": [
+    "pep-0636#4",
+    "pep-0636#6",
+    "pep-0636#2",
+    "pep-0636#5",
+    "pep-0636#3"
+   ]
+  },
+  {
+   "id": "q56",
+   "question": "How do I add an extra condition to a case in a match statement?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0634#4",
+    "pep-0636#4",
+    "pep-0636#15",
+    "pep-0634#3",
+    "pep-0636#2"
+   ]
+  },
+  {
+   "id": "q57",
+   "question": "Which kinds of pattern are guaranteed to always match?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0636#22",
+    "pep-0634#7",
+    "pep-0634#13",
+    "pep-0636#15",
+    "pep-0636#11"
+   ]
+  },
+  {
+   "id": "q58",
+   "question": "How do I type a function over arrays with any number of dimensions?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#5",
+    "pep-0646#20",
+    "pep-0484#41",
+    "pep-0695#61",
+    "pep-0646#59"
+   ]
+  },
+  {
+   "id": "q59",
+   "question": "How do I handle several unrelated exceptions that were raised together?",
+   "rank": 2,
+   "first_stage_rank": 2,
+   "top": [
+    "pep-0654#1",
+    "pep-0654#0",
+    "pep-0654#47",
+    "pep-0484#88",
+    "pep-0654#2"
+   ]
+  },
+  {
+   "id": "q60",
+   "question": "How do I make just one key of a typed dictionary optional?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0703#54",
+    "pep-0589#3",
+    "pep-0589#15",
+    "pep-0008#1",
+    "pep-0570#8"
+   ]
+  },
+  {
+   "id": "q61",
+   "question": "How does a traceback show which part of the line failed?",
+   "rank": 13,
+   "first_stage_rank": 13,
+   "top": [
+    "pep-0709#9",
+    "pep-0654#40",
+    "pep-0654#36",
+    "pep-0654#20",
+    "pep-0657#2"
+   ]
+  },
+  {
+   "id": "q62",
+   "question": "How can I switch off the extra column information stored for tracebacks?",
+   "rank": 5,
+   "first_stage_rank": 5,
+   "top": [
+    "pep-0657#10",
+    "pep-0657#16",
+    "pep-0657#8",
+    "pep-0657#9",
+    "pep-0657#15"
+   ]
+  },
+  {
+   "id": "q63",
+   "question": "How do I annotate a method that returns an instance of whatever class it is called on?",
+   "rank": 14,
+   "first_stage_rank": 14,
+   "top": [
+    "pep-3119#20",
+    "pep-3119#21",
+    "pep-0343#7",
+    "pep-0257#9",
+    "pep-0557#27"
+   ]
+  },
+  {
+   "id": "q64",
+   "question": "How can the type system stop user input from being used to build a database query?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0675#1",
+    "pep-0675#2",
+    "pep-0675#3",
+    "pep-0675#5",
+    "pep-0518#7"
+   ]
+  },
+  {
+   "id": "q65",
+   "question": "Can the standard library TOML module write TOML files?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0680#23",
+    "pep-0680#0",
+    "pep-0680#4",
+    "pep-0680#7",
+    "pep-0680#13"
+   ]
+  },
+  {
+   "id": "q66",
+   "question": "Should a TOML file be opened in text mode or in bytes mode before loading it?",
+   "rank": 7,
+   "first_stage_rank": 7,
+   "top": [
+    "pep-0680#18",
+    "pep-0680#17",
+    "pep-0586#20",
+    "pep-0680#25",
+    "pep-0586#6"
+   ]
+  },
+  {
+   "id": "q67",
+   "question": "How can a library that generates __init__ methods like dataclasses be understood by type checkers?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0681#0",
+    "pep-0681#5",
+    "pep-0681#2",
+    "pep-0681#3",
+    "pep-0681#18"
+   ]
+  },
+  {
+   "id": "q68",
+   "question": "What happens to the reference count of an object that is never freed?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0703#36",
+    "pep-0703#37",
+    "pep-0703#30",
+    "pep-0703#31",
+    "pep-0703#23"
+   ]
+  },
+  {
+   "id": "q69",
+   "question": "Is there a shorter way to declare the type parameters of a generic class?",
+   "rank": 10,
+   "first_stage_rank": 10,
+   "top": [
+    "pep-0695#56",
+    "pep-0695#8",
+    "pep-0695#60",
+    "pep-0695#58",
+    "pep-0695#53"
+   ]
+  },
+  {
+   "id": "q70",
+   "question": "What happens when a type variable is not given a type and it has a fallback?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0484#59",
+    "pep-0526#8",
+    "pep-0484#15",
+    "pep-0484#41",
+    "pep-0646#11"
+   ]
+  },
+  {
+   "id": "q71",
+   "question": "How can a type checker catch that a parent method was renamed and my override no longer overrides anything?",
+   "rank": 11,
+   "first_stage_rank": 11,
+   "top": [
+    "pep-0698#9",
+    "pep-0698#12",
+    "pep-0698#2",
+    "pep-0698#3",
+    "pep-0698#11"
+   ]
+  },
+  {
+   "id": "q72",
+   "question": "Can I use double quotes inside the braces of a double-quoted f-string?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0498#12",
+    "pep-0008#17",
+    "pep-0498#26",
+    "pep-0498#7",
+    "pep-0498#27"
+   ]
+  },
+  {
+   "id": "q73",
+   "question": "Which build option produces a CPython without the global interpreter lock?",
+   "rank": 3,
+   "first_stage_rank": 3,
+   "top": [
+    "pep-0703#88",
+    "pep-0703#19",
+    "pep-0703#1",
+    "pep-0703#89",
+    "pep-0703#81"
+   ]
+  },
+  {
+   "id": "q74",
+   "question": "How does the free-threaded build keep reference counting cheap for the thread that owns an object?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0703#22",
+    "pep-0703#30",
+    "pep-0703#23",
+    "pep-0703#21",
+    "pep-0703#31"
+   ]
+  },
+  {
+   "id": "q75",
+   "question": "What change made list comprehensions cheaper to execute?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0709#0",
+    "pep-0709#11",
+    "pep-0709#15",
+    "pep-0709#1",
+    "pep-0709#10"
+   ]
+  },
+  {
+   "id": "q76",
+   "question": "How do I list the packages a single script file needs, inside the file?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0723#40",
+    "pep-0723#39",
+    "pep-0723#0",
+    "pep-0723#1",
+    "pep-0723#38"
+   ]
+  },
+  {
+   "id": "q77",
+   "question": "Where in the project file do development-only requirement lists go?",
+   "rank": null,
+   "first_stage_rank": null,
+   "top": [
+    "pep-0518#27",
+    "pep-0735#55",
+    "pep-0735#51",
+    "pep-0518#6",
+    "pep-0518#26"
+   ]
+  },
+  {
+   "id": "q78",
+   "question": "How can one group of requirements reuse another group?",
+   "rank": 1,
+   "first_stage_rank": 1,
+   "top": [
+    "pep-0735#13",
+    "pep-0735#30",
+    "pep-0735#5",
+    "pep-0735#27",
+    "pep-0735#21"
+   ]
+  },
+  {
+   "id": "q79",
+   "question": "Which new module offers tools for reading annotations that are evaluated lazily?",
+   "rank": 12,
+   "first_stage_rank": 12,
+   "top": [
+    "pep-0749#27",
+    "pep-0749#26",
+    "pep-3107#9",
+    "pep-0749#9",
+    "pep-0563#5"
+   ]
+  }
+ ]
+}

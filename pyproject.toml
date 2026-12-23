@@ -1,0 +1,21 @@
+[project]
+name = "rag-evals"
+version = "0.1.0"
+description = "A RAG system with the retrieval measured: hit@k on labelled questions, before and after reranking"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ENTYPER" }]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.40"]
+voyage = ["voyageai>=0.3.7"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["rag_evals*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
