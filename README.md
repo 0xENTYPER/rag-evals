@@ -6,6 +6,8 @@ Most RAG demos stop at "it answered my question". This one starts from the quest
 answer can be right at all: **is the right chunk in the top 5?** It has a labelled question set, the metrics,
 and a table of results, so that swapping an embedding model or adding a reranker is a change you can score.
 
+![Figure 1. Where the right chunk landed for each retriever, over 79 labelled questions](media/ranks.png)
+
 ```mermaid
 flowchart LR
   D[60 documents] --> C[section-aware chunks]
@@ -61,6 +63,7 @@ python -m rag_evals eval --retriever bm25+voyage               # hybrid, recipro
 python -m rag_evals eval --retriever bm25+voyage --rerank claude
 python -m rag_evals eval --retriever bm25+voyage --rerank voyage
 python -m rag_evals report --write                             # puts the new rows in the table above
+python tools/make_figures.py                                   # redraws the figure with the new rows
 
 python -m rag_evals ask "Can the standard library write TOML files?" --retriever bm25+voyage
 ```
